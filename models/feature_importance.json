@@ -1,0 +1,22 @@
+{
+  "remaining_wall_pct": 0.3343,
+  "stress_ratio": 0.3158,
+  "is_corrosive_fluid": 0.0139,
+  "wall_loss_rate": 0.0138,
+  "remaining_life_yrs": 0.0135,
+  "soil_corrosivity_index": 0.0124,
+  "wall_loss_mm": 0.0119,
+  "anomaly_score_composite": 0.0114,
+  "friction_factor": 0.0104,
+  "cp_potential_mV": 0.0097,
+  "insulation_type": 0.0094,
+  "humidity_pct": 0.009,
+  "pipe_age_years": 0.0089,
+  "elevation_change_m": 0.0085,
+  "joint_type": 0.0082,
+  "age_material_interaction": 0.0081,
+  "operating_pressure_bar": 0.0078,
+  "environment": 0.0076,
+  "flow_velocity_ms": 0.0075,
+  "pressure_fluctuation_bar": 0.0073
+}

@@ -1,0 +1,336 @@
+{
+  "pipe_materials": {
+    "Carbon Steel": {
+      "roughness_mm": 0.045,
+      "corrosion_rate_mmpy": 0.12,
+      "thermal_exp": 11.7,
+      "max_temp_C": 425,
+      "yield_strength_MPa": 250
+    },
+    "Stainless Steel 304": {
+      "roughness_mm": 0.015,
+      "corrosion_rate_mmpy": 0.02,
+      "thermal_exp": 17.3,
+      "max_temp_C": 760,
+      "yield_strength_MPa": 205
+    },
+    "Stainless Steel 316": {
+      "roughness_mm": 0.015,
+      "corrosion_rate_mmpy": 0.01,
+      "thermal_exp": 16.0,
+      "max_temp_C": 760,
+      "yield_strength_MPa": 215
+    },
+    "Ductile Iron": {
+      "roughness_mm": 0.25,
+      "corrosion_rate_mmpy": 0.08,
+      "thermal_exp": 11.0,
+      "max_temp_C": 350,
+      "yield_strength_MPa": 275
+    },
+    "PVC": {
+      "roughness_mm": 0.0015,
+      "corrosion_rate_mmpy": 0.001,
+      "thermal_exp": 54.0,
+      "max_temp_C": 60,
+      "yield_strength_MPa": 45
+    },
+    "HDPE": {
+      "roughness_mm": 0.007,
+      "corrosion_rate_mmpy": 0.0005,
+      "thermal_exp": 120.0,
+      "max_temp_C": 80,
+      "yield_strength_MPa": 26
+    },
+    "Copper": {
+      "roughness_mm": 0.0015,
+      "corrosion_rate_mmpy": 0.025,
+      "thermal_exp": 16.5,
+      "max_temp_C": 200,
+      "yield_strength_MPa": 70
+    },
+    "GRP/FRP": {
+      "roughness_mm": 0.01,
+      "corrosion_rate_mmpy": 0.003,
+      "thermal_exp": 22.0,
+      "max_temp_C": 150,
+      "yield_strength_MPa": 100
+    },
+    "Titanium Grade 2": {
+      "roughness_mm": 0.01,
+      "corrosion_rate_mmpy": 0.005,
+      "thermal_exp": 8.6,
+      "max_temp_C": 315,
+      "yield_strength_MPa": 275
+    },
+    "Inconel 625": {
+      "roughness_mm": 0.02,
+      "corrosion_rate_mmpy": 0.008,
+      "thermal_exp": 12.8,
+      "max_temp_C": 980,
+      "yield_strength_MPa": 415
+    },
+    "Duplex Steel 2205": {
+      "roughness_mm": 0.015,
+      "corrosion_rate_mmpy": 0.015,
+      "thermal_exp": 13.0,
+      "max_temp_C": 315,
+      "yield_strength_MPa": 450
+    },
+    "Monel 400": {
+      "roughness_mm": 0.02,
+      "corrosion_rate_mmpy": 0.01,
+      "thermal_exp": 13.9,
+      "max_temp_C": 480,
+      "yield_strength_MPa": 240
+    }
+  },
+  "fluid_types": {
+    "Crude Oil": {
+      "density_kgm3": 870,
+      "viscosity_Pa_s": 0.065,
+      "is_corrosive": true,
+      "is_gas": false
+    },
+    "Natural Gas": {
+      "density_kgm3": 0.75,
+      "viscosity_Pa_s": 1.1e-05,
+      "is_corrosive": false,
+      "is_gas": true
+    },
+    "Refined Diesel": {
+      "density_kgm3": 832,
+      "viscosity_Pa_s": 0.004,
+      "is_corrosive": false,
+      "is_gas": false
+    },
+    "Process Water": {
+      "density_kgm3": 998,
+      "viscosity_Pa_s": 0.001,
+      "is_corrosive": true,
+      "is_gas": false
+    },
+    "Steam": {
+      "density_kgm3": 1.2,
+      "viscosity_Pa_s": 1.2e-05,
+      "is_corrosive": true,
+      "is_gas": true
+    },
+    "H2S Rich Gas": {
+      "density_kgm3": 1.36,
+      "viscosity_Pa_s": 1.3e-05,
+      "is_corrosive": true,
+      "is_gas": true
+    },
+    "LPG": {
+      "density_kgm3": 540,
+      "viscosity_Pa_s": 0.00015,
+      "is_corrosive": false,
+      "is_gas": false
+    },
+    "Naphtha": {
+      "density_kgm3": 750,
+      "viscosity_Pa_s": 0.0006,
+      "is_corrosive": false,
+      "is_gas": false
+    },
+    "Produced Water": {
+      "density_kgm3": 1050,
+      "viscosity_Pa_s": 0.0012,
+      "is_corrosive": true,
+      "is_gas": false
+    },
+    "MEG Glycol": {
+      "density_kgm3": 1115,
+      "viscosity_Pa_s": 0.021,
+      "is_corrosive": false,
+      "is_gas": false
+    },
+    "Jet Fuel A1": {
+      "density_kgm3": 804,
+      "viscosity_Pa_s": 0.0015,
+      "is_corrosive": false,
+      "is_gas": false
+    },
+    "Bitumen": {
+      "density_kgm3": 1020,
+      "viscosity_Pa_s": 0.2,
+      "is_corrosive": false,
+      "is_gas": false
+    }
+  },
+  "joint_types": {
+    "Butt Weld": {
+      "base_failure_rate": 0.02
+    },
+    "Socket Weld": {
+      "base_failure_rate": 0.035
+    },
+    "Threaded": {
+      "base_failure_rate": 0.06
+    },
+    "Flanged": {
+      "base_failure_rate": 0.045
+    },
+    "Solvent Cement": {
+      "base_failure_rate": 0.04
+    },
+    "Electrofusion": {
+      "base_failure_rate": 0.015
+    },
+    "Mechanical Coupling": {
+      "base_failure_rate": 0.055
+    },
+    "Brazed": {
+      "base_failure_rate": 0.03
+    }
+  },
+  "environments": {
+    "Onshore Desert": {
+      "temp_range": [
+        25,
+        55
+      ],
+      "humidity_range": [
+        5,
+        25
+      ],
+      "soil_corrosivity": 0.3
+    },
+    "Offshore Platform": {
+      "temp_range": [
+        5,
+        35
+      ],
+      "humidity_range": [
+        70,
+        98
+      ],
+      "soil_corrosivity": 0.9
+    },
+    "Arctic": {
+      "temp_range": [
+        -40,
+        5
+      ],
+      "humidity_range": [
+        40,
+        80
+      ],
+      "soil_corrosivity": 0.2
+    },
+    "Tropical Refinery": {
+      "temp_range": [
+        22,
+        42
+      ],
+      "humidity_range": [
+        60,
+        95
+      ],
+      "soil_corrosivity": 0.6
+    },
+    "Underground": {
+      "temp_range": [
+        5,
+        20
+      ],
+      "humidity_range": [
+        80,
+        100
+      ],
+      "soil_corrosivity": 0.7
+    },
+    "Subsea": {
+      "temp_range": [
+        2,
+        10
+      ],
+      "humidity_range": [
+        100,
+        100
+      ],
+      "soil_corrosivity": 1.0
+    },
+    "Indoor Industrial": {
+      "temp_range": [
+        15,
+        40
+      ],
+      "humidity_range": [
+        30,
+        60
+      ],
+      "soil_corrosivity": 0.1
+    },
+    "Mountain Terrain": {
+      "temp_range": [
+        -10,
+        25
+      ],
+      "humidity_range": [
+        30,
+        70
+      ],
+      "soil_corrosivity": 0.25
+    }
+  },
+  "schedules": [
+    "SCH 5",
+    "SCH 10",
+    "SCH 20",
+    "SCH 40",
+    "SCH 80",
+    "SCH 120",
+    "SCH 160",
+    "XXS"
+  ],
+  "nps_diameters_inch": [
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0,
+    3.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    16.0,
+    20.0,
+    24.0,
+    30.0,
+    36.0,
+    42.0,
+    48.0
+  ],
+  "insulation_types": [
+    "None",
+    "Mineral Wool",
+    "Calcium Silicate",
+    "Polyurethane Foam",
+    "Aerogel",
+    "Fiberglass"
+  ],
+  "coating_types": [
+    "None",
+    "Epoxy",
+    "FBE",
+    "3LPE",
+    "3LPP",
+    "Coal Tar Enamel",
+    "Zinc Rich Primer",
+    "Thermal Spray Aluminum"
+  ],
+  "inspection_methods": [
+    "Visual",
+    "UT Thickness",
+    "MFL",
+    "Radiography",
+    "Eddy Current",
+    "Acoustic Emission",
+    "Hydrostatic Test",
+    "Smart PIG"
+  ]
+}

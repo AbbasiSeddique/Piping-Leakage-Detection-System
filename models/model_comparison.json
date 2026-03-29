@@ -1,0 +1,42 @@
+[
+  {
+    "model": "Random Forest",
+    "precision": 0.5561,
+    "recall": 0.8857,
+    "f1": 0.6832,
+    "auc_roc": 0.9889,
+    "auc_pr": 0.7953,
+    "brier": 0.0149,
+    "cost_score": 2095
+  },
+  {
+    "model": "XGBoost",
+    "precision": 0.4811,
+    "recall": 0.9071,
+    "f1": 0.6287,
+    "auc_roc": 0.988,
+    "auc_pr": 0.8211,
+    "brier": 0.0265,
+    "cost_score": 1985
+  },
+  {
+    "model": "MLP Neural Network",
+    "precision": 0.6772,
+    "recall": 0.7643,
+    "f1": 0.7181,
+    "auc_roc": 0.9871,
+    "auc_pr": 0.753,
+    "brier": 0.0157,
+    "cost_score": 3555
+  },
+  {
+    "model": "XGBoost (Test)",
+    "precision": 0.4961,
+    "recall": 0.9071,
+    "f1": 0.6414,
+    "auc_roc": 0.9891,
+    "auc_pr": 0.7687,
+    "brier": 0.0266,
+    "cost_score": 1945
+  }
+]
